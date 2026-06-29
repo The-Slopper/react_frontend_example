@@ -7,9 +7,11 @@ module.exports = {
       texto: '#cbd5e1',
       fundo: '#e2e8f0',
       ok: '#dc2626',
-      erro: '#22c55e',
+      error: '#22c55e',
     },
     extend: {},
   },
   plugins: [],
 };
+
+const parsedLimit = ;
